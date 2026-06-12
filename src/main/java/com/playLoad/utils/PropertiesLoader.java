@@ -20,5 +20,4 @@ public class PropertiesLoader {
         }
         return value;
     }
-
 }
